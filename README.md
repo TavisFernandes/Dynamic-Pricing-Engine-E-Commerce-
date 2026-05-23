@@ -26,8 +26,3 @@ A polished proof-of-concept showcasing a reinforcement learning–driven pricing
 
 - The dataset for this project is taken from Kaggle:
   https://www.kaggle.com/datasets/suddharshan/retail-price-optimization
-
-## Note for reviewers
-
-- This README describes the contents and goals of the `Dynamic-Pricing-Engine-E-Commerce-` folder only.
-- Please ignore other workspace folders and files when evaluating this project.
